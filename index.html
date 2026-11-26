@@ -557,6 +557,8 @@
     .online-list { list-style: none; margin: 0 0 2.25rem; border-top: 1px solid var(--m300); }
     .online-list li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.9rem 0; border-bottom: 1px solid var(--m300); font-size: 0.88rem; color: var(--m900); }
     .online-list li span { color: var(--schiefer); white-space: nowrap; }
+    .online-list li > a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--m300); }
+    .online-list li > a:hover { border-color: var(--m700); }
     .online-list li.advent-item a { color: var(--m700); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--m300); }
     .online-list li.advent-item a:hover { border-color: var(--m700); }
     /* ADVENT-HINWEIS (blendet sich ab dem Datum in data-until automatisch aus) */
@@ -1090,9 +1092,9 @@
         <p class="rv d2">Kleine Online-Kurse, die du sofort starten kannst. In deinem Tempo, direkt im Browser, mit lebenslangem Zugang.</p>
         <ul class="online-list rv d2">
           <li class="advent-item" data-until="2027-01-01"><a href="face-yoga-advent.html">Neu: Face Yoga im Advent<span data-until="2026-11-30"> · Start 30.11.</span><span data-from="2026-11-30" data-until="2026-12-16"> · Läuft gerade, komm noch dazu</span><span data-from="2026-12-16"> · Einstieg bis 31.12.</span></a> <span>59 €</span></li>
-          <li>Glow-Code · 14-Tage-Programm <span>49 €</span></li>
-          <li>Cupping Kurs <span>ab 49 €</span></li>
-          <li>Mini-Glow <span>29 €</span></li>
+          <li><a href="glow-code.html">Glow-Code · 14-Tage-Programm</a> <span>49 €</span></li>
+          <li><a href="cupping-kurs.html">Cupping Kurs</a> <span>ab 49 €</span></li>
+          <li><a href="miniglow.html">Mini-Glow</a> <span>29 €</span></li>
         </ul>
         <div class="online-actions rv d3">
           <a href="online-kurse.html" class="btn-primary"><span>Alle Online-Kurse</span><svg class="arrow-svg" width="14" height="10" viewBox="0 0 14 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 5h12M8 1l5 4-5 4"/></svg></a>
