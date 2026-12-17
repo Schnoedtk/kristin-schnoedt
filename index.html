@@ -290,25 +290,6 @@
     .testi-sl-dot.active{background:var(--m500);transform:scale(1.35);}
     @media(max-width:900px){.testi{padding:5rem 1.75rem;}.testi-card{flex:0 0 calc(100% - 1.34rem);}}
 
-    /* ---- PMU PARTNER ---- */
-    .partner { background: var(--m200); padding: 7rem 4rem; }
-    .partner-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: start; }
-    .partner-left {}
-    .partner-main-img { width: 100%; aspect-ratio: 3/4; overflow: hidden; position: relative; margin-bottom: 1.5rem; }
-    .partner-main-img img { width: 100%; height: 100%; object-fit: cover; }
-    .partner-main-img::before { content: ''; position: absolute; inset: -1.5rem; border: 1px solid var(--m400); z-index: -1; }
-    .partner-results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
-    .partner-result { aspect-ratio: 4/3; overflow: hidden; }
-    .partner-result img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s var(--ease); }
-    .partner-result:hover img { transform: scale(1.05); }
-    .partner-content {}
-    .partner-tag { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.63rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; padding: 0.4rem 0.9rem; background: var(--white); color: var(--m700); border-radius: 2px; margin-bottom: 1.5rem; }
-    .partner-h2 { font-family: var(--display); font-size: 2.6rem; font-weight: 400; color: var(--m900); line-height: 1.2; margin-bottom: 0.5rem; }
-    .partner-who { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--label); margin-bottom: 1.5rem; }
-    .partner-p { font-size: 0.96rem; line-height: 1.8; color: var(--schiefer); margin-bottom: 2rem; }
-    .partner-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2.5rem; }
-    .ptag { font-size: 0.63rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.38rem 0.85rem; border: 1px solid var(--m400); color: var(--m700); }
-
     /* ---- BLOG ---- */
     .blog { background: var(--white); border-top: 1px solid var(--m200); }
     .blog-head { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 4rem; }
@@ -413,7 +394,6 @@
       .purv-inner { grid-template-columns: 1fr; gap: 4rem; }
       .courses-grid { grid-template-columns: 1fr 1fr; }
       .testi-grid { grid-template-columns: 1fr 1fr; }
-      .partner-inner { grid-template-columns: 1fr; gap: 3rem; }
       .blog-grid { grid-template-columns: 1fr 1fr; }
       .footer-top { grid-template-columns: 1fr 1fr; gap: 3rem; }
       .b2b-inner { flex-wrap: wrap; gap: 2rem; }
@@ -489,7 +469,6 @@
       .sec { padding: 4rem 1.75rem; }
       .treat { padding: 4rem 1.75rem; }
       .purv { padding: 5rem 1.75rem; }
-      .partner { padding: 4rem 1.75rem; }
       .b2b { padding: 3rem 1.75rem; }
       .cta-sec { padding: 5rem 1.75rem; }
       .footer { padding: 4rem 1.75rem 2.5rem; }
@@ -504,7 +483,6 @@
       .purv-products { grid-template-columns: repeat(3,1fr); gap: 0.75rem; }
       .purv-prod:nth-child(2), .purv-prod:nth-child(3) { margin-top: 0; }
       .testi-grid { grid-template-columns: 1fr; }
-      .partner-results { grid-template-columns: repeat(3,1fr); }
       .blog-grid { grid-template-columns: 1fr; }
       .footer-top { grid-template-columns: 1fr; gap: 2rem; }
       .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
@@ -522,7 +500,6 @@
       .mission-quote { font-size: 1.5rem; }
       .purv-pillars { grid-template-columns: 1fr; }
       .treat-badge { width: 110px; height: 110px; right: 0; bottom: 0; }
-      .partner-h2 { font-size: clamp(1.75rem, 7.5vw, 2.6rem); }
       .pain-sec { padding: 3.5rem 1.75rem; }
       .pain-item { font-size: 1.05rem; padding: 0.85rem 1.1rem; }
       .pain-close { font-size: 1.6rem; margin-top: 2rem; }
@@ -1206,34 +1183,6 @@
     </div>
   </section>
 
-  <!-- PMU PARTNER -->
-  <section class="partner" id="permanent-makeup">
-    <div class="partner-inner">
-      <div class="partner-left rv">
-        <div class="partner-main-img">
-          <img src="Bilder/Permantent%20Make-Up/IMG_7153.JPG" alt="Xuefei Lindner, PMU-Spezialistin">
-        </div>
-      </div>
-      <div class="partner-content">
-        <div class="partner-tag rv">Kooperation im Studio</div>
-        <h2 class="partner-h2 rv d1">Permanent Make&#x2011;Up<br>für deinen perfekten Rahmen</h2>
-        <p class="partner-who rv d1">Xuefei Lindner · PMU-Spezialistin</p>
-        <p class="partner-p rv d2">Xuefei Lindner ist meine langjährige Kooperationspartnerin und kommt regelmäßig in mein Studio in Auerbach. Ihre Arbeit ergänzt mein Angebot auf wunderbare Weise: Für Frauen, die natürliche Hautverjüngung und einen perfekt gerahmten Blick miteinander verbinden möchten.</p>
-        <div class="partner-tags rv d3">
-          <span class="ptag">Augenbrauen PMU</span><span class="ptag">Lippen PMU</span><span class="ptag">Eyeliner PMU</span>
-        </div>
-        <a href="https://wa.me/4915757202153" class="btn-primary rv d4" style="display:inline-flex;align-items:center;gap:.8rem;" target="_blank" rel="noopener">
-          <span>PMU Termin anfragen</span><svg class="arrow-svg" width="14" height="10" viewBox="0 0 14 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 5h12M8 1l5 4-5 4"/></svg>
-        </a>
-        <div class="partner-results rv d5" style="margin-top:2rem;">
-          <div class="partner-result"><img src="Bilder/Permantent%20Make-Up/Lidpigmentierung.jpg" alt="Lidpigmentierung"></div>
-          <div class="partner-result"><img src="Bilder/Permantent%20Make-Up/Augenbrauen_PMU.JPG" alt="Augenbrauen PMU"></div>
-          <div class="partner-result"><img src="Bilder/Permantent%20Make-Up/Lippen_PMU.JPG" alt="Lippen PMU"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- BLOG -->
   <section class="sec blog" id="blog">
     <div class="sec-inner">
@@ -1366,7 +1315,6 @@
             <li style="color:rgba(255,255,255,0.45);font-size:0.85rem;line-height:1.6;">Dr.-Heinrich-Stromer-Str. 27<br>91275 Auerbach i.d.Opf.</li>
             <li><a href="https://maps.google.com/?q=Dr.-Heinrich-Stromer-Str.+27,+91275+Auerbach" target="_blank" rel="noopener">Route planen →</a></li>
             <li><a href="#termin">Termin buchen</a></li>
-            <li><a href="#permanent-makeup">Permanent Make-Up</a></li>
             <li><a href="beauty-news.html">Beauty News</a></li>
             <li><a href="kristin-schnoedt.html">Über mich</a></li>
           </ul>
